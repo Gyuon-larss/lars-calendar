@@ -798,7 +798,11 @@ body:has(.viewer[open],#keepsake[open],#ending[open]){overflow:hidden}
 #days button{flex:none;width:42px}
 @media(max-width:700px){#studio{width:min(94vw,460px)}#studio .edit-body{grid-template-columns:100%;padding:16px}}
 </style>
-</head>
+<style>
+#make-card{display:flex;align-items:center;justify-content:center;gap:.5em;margin:9px auto 0;min-height:44px;padding:6px 8px;background:transparent;border:0;font:400 1rem/1.6 "Calendar Song",var(--serif);color:#795427;cursor:pointer}
+#make-card:hover{text-decoration:underline;text-underline-offset:5px}
+body:has(#studio[open]){overflow:hidden}
+</style></head>
 <body>
 <header class="mast"><div class="wrap mast-inner"><button type="button" class="calendar-music" aria-label="播放伴奏"><span class="calendar-music-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M5 3L16 10L5 17Z"/><path d="M6 4V16M14 4V16"/></svg></span> 伴奏</button>
 <audio id="calendar-instrumental" preload="auto" hidden>
@@ -816,7 +820,7 @@ body:has(.viewer[open],#keepsake[open],#ending[open]){overflow:hidden}
 <button type="button" id="again" hidden>重新选择</button>
 </form></dialog>
 <dialog id="ending" aria-labelledby="last-line"><h2 id="last-line">「2027，也要见面」</h2><button id="collect">制作我的年度纪念卡</button><button id="reopen">重新翻开日历</button></dialog><dialog id="studio" aria-labelledby="studio-title">
-<header><h2 id="studio-title">制作我的年度纪念卡</h2><button id="leave-card" aria-label="返回阖页">×</button></header>
+<header><h2 id="studio-title">制作我的年度纪念卡</h2><button id="leave-card" aria-label="关闭纪念卡制作窗口">×</button></header>
 <div class="edit-body">
 <div class="fields">
 <label>你的 ID（选填）<input id="fan" maxlength="24" placeholder="留空则不署名" autocomplete="off"></label>
@@ -3196,7 +3200,7 @@ function home() {
         <p>把音乐节、拼盘和个人演唱会一场场数过，才发现，我们见面最多的季节是春天。</p>
       </div>
     </div></section>
-    <section id="letter" class="letter"><div class="wrap letter-inner"><p class="eyebrow">2027.01.01</p><h2>留给新年的一页</h2><div class="letter-verse">${data.letter.map((stanza, stanzaIndex) => `<p>${stanza.map((line, lineIndex) => stanzaIndex === data.letter.length - 1 && lineIndex === stanza.length - 1 ? `<span class="letter-signoff">${escapeText(line)}</span>` : escapeText(line)).join("<br>")}</p>`).join("")}</div><p class="closing-lines">年末，我们一起翻完了这本日历。<br>而关于你的故事，远远没有结束。</p><p class="dedication">记录于2026年的最后一个冬天<br>写给黄子弘凡，也写给每一个赴约的你</p><p class="maker">制作　vb 别对小狗叽叽歪歪_</p><button id="close-year">阖上日历</button></div></section>`;
+    <section id="letter" class="letter"><div class="wrap letter-inner"><p class="eyebrow">2027.01.01</p><h2>留给新年的一页</h2><div class="letter-verse">${data.letter.map((stanza, stanzaIndex) => `<p>${stanza.map((line, lineIndex) => stanzaIndex === data.letter.length - 1 && lineIndex === stanza.length - 1 ? `<span class="letter-signoff">${escapeText(line)}</span>` : escapeText(line)).join("<br>")}</p>`).join("")}</div><p class="closing-lines">年末，我们一起翻完了这本日历。<br>而关于你的故事，远远没有结束。</p><p class="dedication">记录于2026年的最后一个冬天<br>写给黄子弘凡，也写给每一个赴约的你</p><p class="maker">制作　vb 别对小狗叽叽歪歪_</p><button id="close-year">阖上日历</button><button type="button" id="make-card" aria-haspopup="dialog" aria-controls="studio"><svg width="19" height="16" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><rect x="1" y="1" width="20" height="16" rx="2"/><circle cx="15.5" cy="5.5" r="1.6"/><path d="M1 14L7 7L13 14L17 10L21 14"/></svg>制作我的年度纪念卡</button></div></section>`;
 }
 
 function eventDetail(event, demo) {
@@ -3555,7 +3559,7 @@ function refresh(match){
 }
 box.addEventListener('input',e=>{if(e.target.matches('textarea,#fan'))refresh(false)});
 box.addEventListener('change',e=>{if(e.target.matches('select,[type=date]'))refresh(e.target!==pic)});
-find('collect').onclick=()=>{
+function openStudio(){
  const prior=choices.hidden?answer.textContent.split('\n')[0]:'';
  const changed=prior!==oldChoice; if(changed){
    days.replaceChildren();oldChoice=prior;
@@ -3565,6 +3569,8 @@ find('collect').onclick=()=>{
  box.showModal();box.scrollTop=0;refresh(changed&&prior.startsWith('2026.'));
 };
 pic.value='3';
+find('collect').onclick=openStudio;
+app.addEventListener('click',e=>{if(e.target.closest('#make-card'))openStudio()});
 find('leave-card').onclick=()=>box.close();
 ending.addEventListener('close',()=>box.close());
 find('look').onclick=()=>{
