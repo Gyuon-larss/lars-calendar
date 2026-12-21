@@ -901,7 +901,7 @@ body:has(#guide26[open]){overflow:hidden}
 <h3>04　看看这一年去了哪里</h3><p>点顶部「年度小结」，再点带虚线的数字，查看工作日期、城市足迹和每一场演出。</p>
 <h3>05　写下我的这一年</h3><p>在「新年寄语」下方或阖上日历后，点「生成我的2026追星年度报告」。选「在现场见面」核对所有点亮的行程和路线，点亮地图。选「隔着屏幕相遇」记录舞台、直播和歌曲。</p>
 <p>封面和第三页都能换成自己的照片。左右滑动翻阅纪念册，可以保存单页、长图或精简分享卡。</p>
-<small>草稿和收藏只保存在当前浏览器。记得保存喜欢的图片，也别忘了打开「一封写给你的信」。</small>
+<small>草稿和收藏只保存在当前浏览器。记得保存喜欢的图片，也别忘了打开「一封写给你的信」。<br>本站累计统计月份打开、爱心点亮、小结点击、报告生成、读信和阖上日历的次数。统计不上传昵称、照片或留言。</small>
 <button class="jump26" data-go="months">翻开全年日历</button><button class="jump26" data-go="letter">去写我的年度报告</button></dialog>
 <dialog id="fanMail"  aria-label="写给翻开这本日历的你"><button id="closeMail" aria-label="关闭信件">×</button><h3>写给翻开这本日历的你</h3>
 <p>这一年，你一定也很辛苦吧。<br>在上课、工作、赶路的间隙里，在许多个疲惫又平凡的日子里，依然为一个远方的人留着期待。</p>
@@ -3430,6 +3430,10 @@ function monthPage(month, activeDate) {
     </div>`;
 }
 
+function count26(key){
+ if(!/^https?:$/.test(location.protocol))return;
+ try{fetch('/pulse',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'origin',keepalive:true,body:JSON.stringify(key)}).catch(()=>{})}catch{}
+}
 function navigate() {
   if (viewer.open) viewer.close();
   const hash = location.hash.slice(1);
@@ -3437,6 +3441,7 @@ function navigate() {
   const month = Number(match?.[1]);
   if (month >= 1 && month <= 12) {
     monthPage(month, match[2]);
+    if(previousMonth!==month)count26('m'+month);
     document.title = `${monthNames[month - 1]}月 · 翻开日历以后`;
     const day = match[2] && document.getElementById(`day-${match[2]}`);
     if (day) {
@@ -3578,7 +3583,7 @@ function showList(label, note, html) {
   listDialog.querySelector('h2').textContent = label;
   listDialog.querySelector('p').textContent = note;
   nav.innerHTML = html;
-  listDialog.showModal();
+  listDialog.showModal();count26('s'+label);
   nav.scrollTop = 0;
 }
 function openList(label) {
@@ -3653,7 +3658,7 @@ listDialog.addEventListener('click', event => {
   if (event.target.closest('a')) listDialog.close();
 });
 app.addEventListener('click', event => {
-  if (event.target.closest('#close-year')) ending.showModal();
+  if (event.target.closest('#close-year')) {ending.showModal();count26('close')}
 });
 ending.querySelector('#reopen').onclick = () => {
   ending.close();
@@ -3807,6 +3812,7 @@ function memories26(){
 }
 window.updateAlbumMarks=memories26;
 function mark(e,yes){
+ if(yes&&!savedMarks.has(codeOf(e)))count26('h'+e.date+'|'+e.title);
  if(yes)savedMarks.add(codeOf(e));else savedMarks.delete(codeOf(e));
  const ok=set26('marks',[...savedMarks]);memories26();
  if(!ok)for(const b of app.querySelectorAll('[data-mem26]'))if(slots[b.dataset.mem26]===e)b.querySelector('span').textContent+='（仅本次有效）'
@@ -3936,7 +3942,7 @@ $('next').onclick=async()=>{
  try{
  wait.textContent=lines[0];
  await Promise.all([generate(),(async()=>{if(reduceMotion.matches)return;for(const msg of lines){wait.textContent=msg;await pause(650)}})()]);
- go(4);turn(0)
+ go(4);turn(0);count26("report")
  }catch(err){console.error(err);go(3);$('warn').textContent='生成失败，请检查照片，再试一次。'}finally{busy=false;wait.hidden=true;$('next').disabled=false}
 };
 // DataV administrative boundaries and city centres, embedded for offline rendering.
@@ -4091,7 +4097,7 @@ function jpgLink(data){
 $('allJpg').ontoggle=()=>{
  if($('allJpg').open)$('allJpg').scrollIntoView({block:'nearest'})
 };
-document.addEventListener('click',ev=>{if(ev.target.closest('.readFan')){$('fanMail').showModal();$('fanMail').scrollTop=0}});
+document.addEventListener('click',ev=>{if(ev.target.closest('.readFan')){$('fanMail').showModal();count26('mail');$('fanMail').scrollTop=0}});
 $('closeMail').onclick=()=>$('fanMail').close();
 $('simple26').onclick=()=>{
  if(simple){turn(page);return}
