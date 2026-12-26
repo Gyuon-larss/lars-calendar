@@ -934,24 +934,36 @@ html:has(#midnight27[open]){overflow:hidden}
 #recall26 .tmTabs{display:flex;gap:30px;margin:8px 0 22px;border-bottom:1px solid #e4cda6}
 #recall26 .tmTabs button{padding:8px 2px 9px;margin:0 0 -1px;font-size:15px;color:#90683c;min-height:44px}
 #recall26 .tmTabs button[aria-pressed=true]{border-bottom:2px solid #945922;color:#5e391a}
-#recall26 .tmSummary{text-align:center;line-height:1.86;font-size:clamp(14px,4.15vw,17px);color:#714725;margin-bottom:26px;text-wrap:balance}
-#recall26 .tmSummary b{display:inline-block;font:italic 1.62em AlbumSong,serif;color:#9d5d18;margin:0 3px}
-#recall26 .tmSummary small{font-size:13px;line-height:1.7;margin:8px auto 0;color:#91643a}
-#recall26 .tmList{list-style:none;padding:0;margin:0 0 0 78px}
-#recall26 .tmList li{position:relative;padding-left:24px}
-#recall26 .tmList li:not(:last-child):before{content:"";position:absolute;left:0;top:11px;width:1px;height:100%;background:#d8b27a}
-#recall26 .tmList li:after{content:"";position:absolute;left:-4px;top:7px;width:7px;height:7px;border:1px solid #bd873c;border-radius:50%;box-shadow:0 0 0 4px var(--cream);background:#e3b05f;pointer-events:none}
-#recall26 .tmList li:first-child:after,#recall26 .tmList li:last-child:after{border:0;left:-7px;top:3px;width:15px;height:15px;border-radius:0;background:#ad7126;clip-path:polygon(50% 0,62% 33%,100% 50%,62% 63%,50% 100%,37% 63%,0 50%,37% 33%)}
-#recall26 .tmList a{display:block;border:0;padding:0;min-height:50px;line-height:22px;font-size:16px;color:#53331d}
-#recall26 .tmList time{position:absolute;left:-76px;top:-1px;color:#82552b;font:17px/1.4 AlbumSong,serif;white-space:nowrap}
-#recall26 .tmList time.range{font-size:13px;line-height:24px;left:-79px}
-#recall26 .tmList small{font-size:12px;letter-spacing:.05em;color:#93693d;display:inline-block;margin-left:12px}
-#recall26 .tmList .tmText{display:block;font-size:14px;line-height:1.6;margin-top:5px;color:#6d4e34;overflow-wrap:anywhere}
-#recall26 .tmGap{padding:10px 0 14px;font-size:12px;color:#926438;display:flex;align-items:center;gap:8px}
-#recall26 .tmGap:after{content:"";width:20px;height:1px;background:#dec49b}
-#recall26 .tmEnd{text-align:center;margin:25px 0 20px;padding-top:19px;border-top:1px dashed #dabb8d;color:#734728;line-height:1.9;text-wrap:balance}
-#recall26 .tmSave{background:#79522f;color:#fff9ed;border:none;display:flex;align-items:center;gap:9px;justify-content:center;width:100%;min-height:46px;font:15px AlbumSong,serif;border-radius:6px;margin:0}
-#recall26 .tmSave:disabled{opacity:.75}
+:is(#recall26,#reportTimeline27) .tmSummary{text-align:center;line-height:1.86;font-size:clamp(14px,4.15vw,17px);color:#714725;margin-bottom:26px;text-wrap:balance}
+:is(#recall26,#reportTimeline27) .tmSummary b{display:inline-block;font:italic 1.62em AlbumSong,serif;color:#9d5d18;margin:0 3px}
+:is(#recall26,#reportTimeline27) .tmSummary small{font-size:13px;line-height:1.7;margin:8px auto 0;color:#91643a}
+:is(#recall26,#reportTimeline27) .tmList{list-style:none;padding:0;margin:0 0 0 78px}
+:is(#recall26,#reportTimeline27) .tmList li{position:relative;padding-left:24px}
+:is(#recall26,#reportTimeline27) .tmList li:not(:last-child):before{content:"";position:absolute;left:0;top:11px;width:1px;height:100%;background:#d8b27a}
+:is(#recall26,#reportTimeline27) .tmList li:after{content:"";position:absolute;left:-4px;top:7px;width:7px;height:7px;border:1px solid #bd873c;border-radius:50%;box-shadow:0 0 0 4px var(--cream);background:#e3b05f;pointer-events:none}
+:is(#recall26,#reportTimeline27) .tmList li:first-child:after,:is(#recall26,#reportTimeline27) .tmList li:last-child:after{border:0;left:-7px;top:3px;width:15px;height:15px;border-radius:0;background:#ad7126;clip-path:polygon(50% 0,62% 33%,100% 50%,62% 63%,50% 100%,37% 63%,0 50%,37% 33%)}
+:is(#recall26,#reportTimeline27) .tmList :is(a,.tmLine27){display:block;border:0;padding:0;min-height:50px;line-height:22px;font-size:16px;color:#53331d}
+:is(#recall26,#reportTimeline27) .tmList time{position:absolute;left:-76px;top:-1px;color:#82552b;font:17px/1.4 AlbumSong,serif;white-space:nowrap}
+:is(#recall26,#reportTimeline27) .tmList time.range{font-size:13px;line-height:24px;left:-79px}
+:is(#recall26,#reportTimeline27) .tmList small{font-size:12px;letter-spacing:.05em;color:#93693d;display:inline-block;margin-left:12px}
+:is(#recall26,#reportTimeline27) .tmList .tmText{display:block;font-size:14px;line-height:1.6;margin-top:5px;color:#6d4e34;overflow-wrap:anywhere}
+:is(#recall26,#reportTimeline27) .tmGap{padding:10px 0 14px;font-size:12px;color:#926438;display:flex;align-items:center;gap:8px}
+:is(#recall26,#reportTimeline27) .tmGap:after{content:"";width:20px;height:1px;background:#dec49b}
+:is(#recall26,#reportTimeline27) .tmEnd{text-align:center;margin:25px 0 20px;padding-top:19px;border-top:1px dashed #dabb8d;color:#734728;line-height:1.9;text-wrap:balance}
+:is(#recall26,#reportTimeline27) button.tmSave{background:#79522f;color:#fff9ed;border:none;display:flex;align-items:center;gap:9px;justify-content:center;width:100%;min-height:46px;font:15px AlbumSong,serif;border-radius:6px;margin:0}
+:is(#recall26,#reportTimeline27) .tmSave:disabled{opacity:.75}
+#letter .tease27,#ending .tease27{font:400 clamp(13px,3.55vw,15px)/1.9 AlbumSong,var(--serif);color:#90683e;text-align:center;margin:12px auto 18px;letter-spacing:.025em}
+.tease27[hidden],#reportTimeline27[hidden]{display:none!important}
+#studio #reportTimeline27{text-align:left;margin:14px 0 0;padding-top:21px;border-top:1px dashed #d6b481}
+#studio #reportTitle27{color:#674321;font-size:clamp(20px,5.4vw,23px);text-align:center;letter-spacing:.06em;line-height:1.55;margin:0 auto 10px}
+#reportTitle27:focus:not(:focus-visible){outline:none}
+#studio #returnReport27{display:block;margin:10px auto 0;font-size:15px}
+#studio #forward.goTimeline27{white-space:nowrap;background:#f8ecd6;font-size:15px;border-radius:5px;padding:4px;color:#774717}
+#forward.goTimeline27:after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);vertical-align:3px;margin-left:7px}
+#reportTimeline27 .tmList{margin-left:76px}
+#reportTimeline27 .tmList li{padding-left:19px}
+#reportTimeline27 .tmList time.range{left:-76px}
+@media(max-width:360px){#studio #result .duo{gap:3px;font-size:14px}#studio #result .duo button{padding-inline:2px}}
 #tmExport{padding:0;width:min(94vw,486px)}
 #tmExport header{position:sticky;top:0;background:#fff9ed;border-bottom:1px solid #e4cda6;padding:12px 45px 11px 16px;z-index:1}
 #tmExport h2{font-size:17px;margin:0}#tmExport .exit26{top:3px}
@@ -1018,7 +1030,7 @@ html:has(#midnight27[open]){overflow:hidden}
 <h3>03　找回我的回忆</h3><p>点亮爱心或在报告里补记见面后，回到「全年日历」，在月份上方点「我的回忆」。切换到「相遇时间轴」，就能看到每次见面的日期和间隔。点活动可回到当天，滑到底部可以保存长图。点「补记一次见面」可添加日期、城市和活动名称。手动记录与年度报告同步，点记录可修改。多天录制的实际到场日可在年度报告中补填。</p>
 <h3>04　看看这一年去了哪里</h3><p>点顶部「年度小结」，再点带虚线的数字，查看工作日期、城市足迹和每一场演出。</p>
 <h3>05　写下我的这一年</h3><p>在「新年寄语」下方或阖上日历后，点「生成我的2026追星年度报告」。选「在现场见面」核对所有点亮的行程和路线，点亮地图。选「隔着屏幕相遇」记录舞台、直播和歌曲。</p>
-<p>封面和第三页都能换成自己的照片。左右滑动翻阅纪念册，可以保存单页、长图或精简分享卡。</p>
+<p>封面和第三页都能换成自己的照片。左右滑动翻阅纪念册，可以保存单页、长图或精简分享卡。有见面记录时，翻到第 4 页往下滑，还能看到并单独保存相遇时间轴。</p>
 <small>草稿和收藏只保存在当前浏览器。记得保存喜欢的图片，也别忘了打开「一封写给你的信」。<br>本站累计统计月份打开、爱心点亮、小结点击、报告生成、读信和阖上日历的次数。统计不上传昵称、照片或留言。</small>
 <button class="jump26" data-go="months">翻开全年日历</button><button class="jump26" data-go="letter">去写我的年度报告</button></dialog>
 <dialog id="fanMail"  aria-label="写给翻开这本日历的你"><button id="closeMail" aria-label="关闭信件">×</button><h3>写给翻开这本日历的你</h3>
@@ -1026,7 +1038,7 @@ html:has(#midnight27[open]){overflow:hidden}
 <p>也许你跨越了很远的距离去见他，也许你们至今还没有见过面。</p>
 <p>但那些因为他而感到快乐的瞬间，那些因为有所期待而认真生活的日子，都真真切切地属于你。</p>
 <p>新的一年，愿你也能去想去的地方，见想见的人，过想过的生活。</p>
-<p>祝黄子弘凡，也祝你。<br>2027，平安顺遂。</p></dialog><dialog id="ending" aria-labelledby="last-line"><h2 id="last-line">「2027，也要见面」</h2><button id="collect">生成我的2026追星年度报告</button><button type="button" class="readFan" aria-haspopup="dialog" aria-controls="fanMail"><svg width="19" height="16" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1" y="2" width="20" height="14" rx="2"/><path d="M2 4L11 11L20 4"/></svg>一封写给你的信</button><button id="reopen">重新翻开日历</button></dialog><dialog id="studio" aria-labelledby="studio-title">
+<p>祝黄子弘凡，也祝你。<br>2027，平安顺遂。</p></dialog><dialog id="ending" aria-labelledby="last-line"><h2 id="last-line">「2027，也要见面」</h2><button id="collect">生成我的2026追星年度报告</button><button type="button" class="readFan" aria-haspopup="dialog" aria-controls="fanMail"><svg width="19" height="16" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1" y="2" width="20" height="14" rx="2"/><path d="M2 4L11 11L20 4"/></svg>一封写给你的信</button><p class="tease27" hidden>还有一页日历，要等到明年才能翻开。<br><time datetime="2027-01-01">2027.01.01</time> 我们再见。</p><button id="reopen">重新翻开日历</button></dialog><dialog id="studio" aria-labelledby="studio-title">
 <header><h2 id="studio-title">生成我的2026追星年度报告<small id="saveInfo26" role="status"></small></h2><button id="leave-card" aria-label="关闭纪念卡制作窗口">×</button></header>
 <div id="progress"></div><div class="book">
 <div id="resume26" hidden><h3>上一次的故事，还没有写完。</h3><p>要继续填写吗？</p><button class="primary" id="continue26">继续填写</button><button id="restart26">重新开始</button></div>
@@ -1060,7 +1072,12 @@ html:has(#midnight27[open]){overflow:hidden}
 <label>写给明年的自己<textarea id="selfWish" maxlength="42" rows="2" placeholder="愿我依然有勇气去见想见的人。"></textarea></label>
 <label>明年想和他相遇的城市<input id="future" maxlength="16" placeholder="留空就把下一次相遇交给明年"></label></section>
 <p id="status26">进度与照片将暂存在此浏览器，换设备不会同步。</p><button id="erase26">清除填写记录</button><p id="warn" role="alert"></p><div class="duo"><button id="prev">上一步</button><button class="primary" id="next">下一步</button></div></div>
-<div id="result" hidden><img id="postcard" alt="个人年度纪念册"><div class="duo"><button id="backPage">‹ 上一页</button><span id="index" aria-live="polite"></span><button id="forward">下一页 ›</button></div><button id="simple26">查看精简分享卡</button><a id="save-card">保存本页</a><a id="whole" download="Lars-2026-完整纪念册.jpg">保存四页长图</a><p>左右滑动翻页。下载不成功时，可展开下方原图。</p><details id="allJpg" style="text-align:center;color:#77512c"><summary style="cursor:pointer;padding:12px 0">展开四页，逐张长按保存</summary><div id="jpgList"></div></details><button id="revise">返回修改</button></div></div>
+<div id="result" hidden><img id="postcard" alt="个人年度纪念册"><div class="duo"><button id="backPage">‹ 上一页</button><span id="index" aria-live="polite"></span><button id="forward">下一页 ›</button></div><button id="simple26">查看精简分享卡</button><a id="save-card">保存本页</a><a id="whole" download="Lars-2026-完整纪念册.jpg">保存四页长图</a><p>左右滑动翻页。下载不成功时，可展开下方原图。</p><details id="allJpg" style="text-align:center;color:#77512c"><summary style="cursor:pointer;padding:12px 0">展开四页，逐张长按保存</summary><div id="jpgList"></div></details><button id="revise">返回修改</button>
+<section id="reportTimeline27" hidden aria-labelledby="reportTitle27">
+<h3 id="reportTitle27" tabindex="-1">我的相遇时间轴</h3>
+<div id="reportRows27"></div>
+<button id="returnReport27" type="button">↑ 返回年度报告</button>
+</section></div></div>
 </dialog>
 
 <footer class="footer"><div class="wrap"><span class="footer-farewell">阖上日历 愿你2027平安顺遂</span><a class="handwritten-link" href="#months">返回全年日历</a></div></footer>
@@ -3484,7 +3501,7 @@ function home() {
         <p>把音乐节、拼盘和个人演唱会一场场数过，才发现，我们见面最多的季节是春天。</p>
       </div>
     </div></section>
-    <section id="letter" class="letter"><div class="wrap letter-inner"><p class="eyebrow">2027.01.01</p><h2>留给新年的一页</h2><div class="letter-verse">${data.letter.map((stanza, stanzaIndex) => `<p>${stanza.map((line, lineIndex) => stanzaIndex === data.letter.length - 1 && lineIndex === stanza.length - 1 ? `<span class="letter-signoff">${escapeText(line)}</span>` : escapeText(line)).join("<br>")}</p>`).join("")}</div><p class="closing-lines">年末，我们一起翻完了这本日历。<br>而关于你的故事，远远没有结束。</p><p class="dedication">记录于2026年的最后一个冬天<br>写给黄子弘凡，也写给每一个赴约的你</p><p class="maker">制作　vb 别对小狗叽叽歪歪_</p><button id="close-year">阖上日历</button><button type="button" id="make-card" aria-haspopup="dialog" aria-controls="studio"><svg width="19" height="16" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><rect x="1" y="1" width="20" height="16" rx="2"/><circle cx="15.5" cy="5.5" r="1.6"/><path d="M1 14L7 7L13 14L17 10L21 14"/></svg>生成我的2026追星年度报告</button><button type="button" class="readFan" aria-haspopup="dialog" aria-controls="fanMail"><svg width="19" height="16" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1" y="2" width="20" height="14" rx="2"/><path d="M2 4L11 11L20 4"/></svg>一封写给你的信</button><section hidden id="together26" aria-label="共同点亮的爱心"><svg class="glint" aria-hidden="true" viewBox="0 0 150 16"><path stroke="currentColor" stroke-width=".7" d="M0 8H60M90 8H150"/><path fill="currentColor" d="M75 0Q75 8 83 8Q75 8 75 16Q75 8 67 8Q75 8 75 0"/></svg><p>截至此刻，<br>已经有 <strong></strong> 颗爱心，<br>落在了黄子弘凡的2026年里。</p><p>谢谢每一个在场的你。</p></section></div></section>`;
+    <section id="letter" class="letter"><div class="wrap letter-inner"><p class="eyebrow">2027.01.01</p><h2>留给新年的一页</h2><div class="letter-verse">${data.letter.map((stanza, stanzaIndex) => `<p>${stanza.map((line, lineIndex) => stanzaIndex === data.letter.length - 1 && lineIndex === stanza.length - 1 ? `<span class="letter-signoff">${escapeText(line)}</span>` : escapeText(line)).join("<br>")}</p>`).join("")}</div><p class="closing-lines">年末，我们一起翻完了这本日历。<br>而关于你的故事，远远没有结束。</p><p class="dedication">记录于2026年的最后一个冬天<br>写给黄子弘凡，也写给每一个赴约的你</p><p class="maker">制作　vb 别对小狗叽叽歪歪_</p><button id="close-year">阖上日历</button><button type="button" id="make-card" aria-haspopup="dialog" aria-controls="studio"><svg width="19" height="16" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><rect x="1" y="1" width="20" height="16" rx="2"/><circle cx="15.5" cy="5.5" r="1.6"/><path d="M1 14L7 7L13 14L17 10L21 14"/></svg>生成我的2026追星年度报告</button><button type="button" class="readFan" aria-haspopup="dialog" aria-controls="fanMail"><svg width="19" height="16" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1" y="2" width="20" height="14" rx="2"/><path d="M2 4L11 11L20 4"/></svg>一封写给你的信</button><p class="tease27" hidden>还有一页日历，要等到明年才能翻开。<br><time datetime="2027-01-01">2027.01.01</time> 我们再见。</p><section hidden id="together26" aria-label="共同点亮的爱心"><svg class="glint" aria-hidden="true" viewBox="0 0 150 16"><path stroke="currentColor" stroke-width=".7" d="M0 8H60M90 8H150"/><path fill="currentColor" d="M75 0Q75 8 83 8Q75 8 75 16Q75 8 67 8Q75 8 75 0"/></svg><p>截至此刻，<br>已经有 <strong></strong> 颗爱心，<br>落在了黄子弘凡的2026年里。</p><p>谢谢每一个在场的你。</p></section></div></section>`;
 }
 
 function eventDetail(event, demo) {
@@ -3729,7 +3746,9 @@ let heartWatcher26;
 let previousMonth = 0;
 let observer;
 // All transitions follow China Standard Time, even if the viewer is abroad.
+const earlyStart27=Date.parse('2026-12-26T00:00:00+08:00'),newYear27=Date.parse('2027-01-01T00:00:00+08:00');
 const coverDates27=[
+ [earlyStart27,'这一年的日历，还剩下最后几页\n趁着新年还没到，我们一起往回翻翻吧'],
  [Date.parse('2026-12-31T16:21:00+08:00'),'这一年还剩下最后几个小时，\n陪我一起把它翻完吧。'],
  [Date.parse('2027-01-01T00:00:00+08:00'),'昨天还是去年，\n今天已经是我们一起走进的新一年。'],
  [Date.parse('2027-01-02T00:00:00+08:00'),'翻过了去年的最后一页，\n我们一起走进了新的一年。'],
@@ -3738,9 +3757,11 @@ const coverDates27=[
 let coverAlarm27;
 function updateCover27(){
  clearTimeout(coverAlarm27);
+ const now=Date.now();
+ document.querySelectorAll('.tease27').forEach(p=>p.hidden=now<earlyStart27||now>=newYear27);
  const node=document.getElementById('yearWhisper');
  if(!node)return;
- let msg='';const now=Date.now();
+ let msg='';
  for(const [at,line] of coverDates27){
   if(now<at){coverAlarm27=setTimeout(updateCover27,Math.min(2147480000,at-now));break}
   msg=line
@@ -4267,7 +4288,7 @@ function tmData(){
  else if(gaps.some(x=>x>=60))ending=['翻过好几个月的日历，','终于又到了见你的那天。'];
  return {rows,intro,spanLine,ending,unknown}
 }
-function tmRender(menu,model){
+function tmRender(menu,model,readOnly=false){
  const {rows,intro,spanLine,ending,unknown}=model;
  const el=(parent,tag,cls='',value='')=>{
   const node=document.createElement(tag);node.className=cls;node.textContent=value;parent.append(node);return node
@@ -4280,11 +4301,13 @@ function tmRender(menu,model){
  if(unknown)el(summary,'small','','在年度报告中填好实际到场日，就能算出相隔天数。');
  const list=el(menu,'ol','tmList');
  for(const row of rows){
-  const li=el(list,'li'),a=el(li,row.manual?'button':'a',row.manual?'tmManual':'');
-  if(row.manual){a.type='button';a.onclick=()=>editMemory27(row.manual)}
-  else a.href=row.href;
+  const li=el(list,'li'),a=el(li,readOnly?'div':row.manual?'button':'a',readOnly?'tmLine27':row.manual?'tmManual':'');
+  if(!readOnly){
+   if(row.manual){a.type='button';a.onclick=()=>editMemory27(row.manual)}
+   else a.href=row.href
+  }
   const time=el(a,'time',row.range?'range':'',row.label);if(!row.range)time.dateTime=row.date;
-  a.append(row.place||row.num);if(row.place||row.manual)el(a,'small','',row.place?row.num:'');
+  a.append(row.place||row.num);if(row.place||(!readOnly&&row.manual))el(a,'small','',row.place?row.num:'');
   el(a,'span','tmText',row.title);
   if(row.gap)el(li,'div','tmGap',row.gap)
  }
@@ -4648,19 +4671,39 @@ function jpgLink(data){
  jpgLinks.push(url);return url
  }catch{return data}
 }
+function showReportTimeline27(){
+ const panel=$('reportTimeline27'),rows=$('reportRows27'),next=$('forward');
+ const model=!simple&&(page===3||$('allJpg').open)?tmData():null;
+ panel.hidden=!model?.rows.length;
+ rows.replaceChildren();
+ if(!panel.hidden)tmRender(rows,model,true);
+ const atEnd=page===3&&!panel.hidden;
+ next.disabled=simple||(page===3&&!atEnd);
+ next.classList.toggle('goTimeline27',atEnd);
+ next.textContent=atEnd?'时间轴':'下一页 ›';
+ next.setAttribute('aria-label',atEnd?'下滑查看我的相遇时间轴':'下一页')
+}
+function scrollReport27(toTimeline){
+ const title=$('reportTitle27'),offset=title.getBoundingClientRect().top-box.getBoundingClientRect().top;
+ const top=toTimeline?box.scrollTop+offset-box.querySelector('header').offsetHeight-14:0;
+ (toTimeline?title:$('forward')).focus({preventScroll:true});
+ box.scrollTo({top,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})
+}
+$('returnReport27').onclick=()=>scrollReport27(false);
 $('allJpg').ontoggle=()=>{
+ showReportTimeline27();
  if($('allJpg').open)$('allJpg').scrollIntoView({block:'nearest'})
 };
 document.addEventListener('click',ev=>{if(ev.target.closest('.readFan')){$('fanMail').showModal();count26('mail');$('fanMail').scrollTop=0}});
 $('closeMail').onclick=()=>$('fanMail').close();
 $('simple26').onclick=()=>{
  if(simple){turn(page);return}
- clearTimeout(timer);simple=true;result.src=files[4];result.alt='精简分享卡';$('index').textContent='精简版';$('simple26').textContent='返回四页纪念册';$('save-card').href=files[4];$('save-card').download='Lars-2026-分享卡.jpg';$('save-card').textContent='保存精简分享卡';$('backPage').disabled=$('forward').disabled=true;box.scrollTop=0
+ clearTimeout(timer);simple=true;showReportTimeline27();result.src=files[4];result.alt='精简分享卡';$('index').textContent='精简版';$('simple26').textContent='返回四页纪念册';$('save-card').href=files[4];$('save-card').download='Lars-2026-分享卡.jpg';$('save-card').textContent='保存精简分享卡';$('backPage').disabled=$('forward').disabled=true;box.scrollTop=0
 };
 function turn(i){
  if(i<0||i>3)return;
  simple=false;$('simple26').textContent='查看精简分享卡';$('save-card').textContent='保存第 '+(i+1)+' 页';
- clearTimeout(timer);page=i;$('index').textContent='0'+(i+1)+' / 04';$('backPage').disabled=!i;$('forward').disabled=i===3;
+ clearTimeout(timer);page=i;$('index').textContent='0'+(i+1)+' / 04';$('backPage').disabled=!i;showReportTimeline27();
  $('save-card').download='Lars-2026-0'+(i+1)+'.jpg';$('save-card').href=files[i];
  result.alt='年度纪念册 · 第'+(i+1)+'页';
  let frames=i===1?lights:i===3?3:0;
@@ -4668,7 +4711,7 @@ function turn(i){
  let k=0;const tick=()=>{result.src=k===frames?files[i]:draw(i,k,k);if(k++<frames)timer=setTimeout(tick,i===3?500:Math.max(65,1200/frames))};tick()
  }else result.src=files[i]
 }
-$('backPage').onclick=()=>turn(page-1);$('forward').onclick=()=>turn(page+1);
+$('backPage').onclick=()=>turn(page-1);$('forward').onclick=()=>page===3?scrollReport27(true):turn(page+1);
 $('revise').onclick=()=>{clearTimeout(timer);go(page)};
 let touch;
 result.ontouchstart=e=>touch=e.touches.length===1?e.touches[0]:null;
